@@ -1,11 +1,11 @@
 {
   "source": "https://pokernomoney.ru/",
-  "updated_at": "2026-11-30T03:28:04+03:00",
-  "fetched_at": "2026-11-30T03:28:04+03:00",
-  "lastSuccessfulSync": "2026-11-30T03:28:04+03:00",
+  "updated_at": "2026-11-30T11:51:09+03:00",
+  "fetched_at": "2026-11-30T11:51:09+03:00",
+  "lastSuccessfulSync": "2026-11-30T11:51:09+03:00",
   "club_count": 103,
-  "event_count": 37,
-  "source_card_count": 37,
+  "event_count": 45,
+  "source_card_count": 45,
   "exact_homepage_match": true,
   "clubs": [
     {
@@ -41,7 +41,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM PKO PROGRESSIVE BOUNTY TOURNAMENT 19:00 Бесплатно AA poker club ул. Генерала Белова, 8",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -73,7 +73,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM BASIC 16:00 Бесплатно вход до 18:25 Ace Poker Club улица Сергия Радонежского, 9с5",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         },
         {
@@ -96,7 +96,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM Фрирол FREEROLL 19:00 Бесплатно вход до 22:00 Ace Poker Club улица Сергия Радонежского, 9с5",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -148,7 +148,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "Классика CHAMPION HUNT 18:00 1 000 ₽ Aria Royale ул. Братиславская, д. 28 (2 этаж)",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -208,7 +208,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM Классика Вечерняя классика 19:00 Бесплатно вход до 22:30 BetPoker ★ 5.0 (13) ул. Арбат, 25/36",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -266,29 +266,6 @@
       "contacts": {},
       "schedule": [
         {
-          "_id": "526bbf49",
-          "date": "2026-11-30",
-          "time": "19:00",
-          "club": "BULLET CLUB",
-          "tournament": "Hunter on the board",
-          "fee_rub": 1000,
-          "type": "",
-          "game": null,
-          "district": null,
-          "source_url": "https://pokernomoney.ru/tournaments/31025",
-          "address": "Бережковская наб., 20 стр. 9",
-          "late_reg_until": null,
-          "late_reg_minutes": null,
-          "late_reg_source": null,
-          "reentry_limit": null,
-          "reentry_cost_rub": null,
-          "addon_allowed": null,
-          "duration_minutes": null,
-          "source_card_text": "★ PREMIUM Hunter on the board 19:00 1 000 ₽ BULLET CLUB Бережковская наб., 20 стр. 9",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
-          "source": "https://pokernomoney.ru"
-        },
-        {
           "_id": "aededf78",
           "date": "2026-11-30",
           "time": "19:00",
@@ -308,18 +285,41 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM Бережковский Win Rate 19:00 1 500 ₽ BULLET CLUB Бережковская наб., 20 стр. 9",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
       "coordinates": null,
-      "upcoming": 2
+      "upcoming": 1
     },
     {
       "name": "CARTEL POKER CLUB",
       "address": "Волоколамское шоссе, 124",
       "contacts": {},
       "schedule": [
+        {
+          "_id": "51fc33de",
+          "date": "2026-11-30",
+          "time": "18:30",
+          "club": "CARTEL POKER CLUB",
+          "tournament": "Обучение",
+          "fee_rub": 0,
+          "type": "Обучающий",
+          "game": null,
+          "district": null,
+          "source_url": "https://pokernomoney.ru/tournaments/39900",
+          "address": "Волоколамское шоссе, 124",
+          "late_reg_until": "22:30",
+          "late_reg_minutes": 240,
+          "late_reg_source": "homepage_text",
+          "reentry_limit": null,
+          "reentry_cost_rub": null,
+          "addon_allowed": null,
+          "duration_minutes": null,
+          "source_card_text": "Обучающий Обучение 18:30 Бесплатно вход до 22:30 CARTEL POKER CLUB Волоколамское шоссе, 124",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
+          "source": "https://pokernomoney.ru"
+        },
         {
           "_id": "ec25c193",
           "date": "2026-11-30",
@@ -332,15 +332,15 @@
           "district": null,
           "source_url": "https://pokernomoney.ru/tournaments/37946",
           "address": "Волоколамское шоссе, 124",
-          "late_reg_until": null,
-          "late_reg_minutes": null,
-          "late_reg_source": null,
+          "late_reg_until": "22:30",
+          "late_reg_minutes": 210,
+          "late_reg_source": "homepage_text",
           "reentry_limit": null,
           "reentry_cost_rub": null,
           "addon_allowed": null,
           "duration_minutes": null,
-          "source_card_text": "Феникс PHOENIX TOURNAMENT 19:00 1 500 ₽ CARTEL POKER CLUB Волоколамское шоссе, 124",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "source_card_text": "Феникс PHOENIX TOURNAMENT 19:00 1 500 ₽ вход до 22:30 CARTEL POKER CLUB Волоколамское шоссе, 124",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         },
         {
@@ -363,11 +363,11 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "Freezeout FREEZEOUT 23:30 23:30 1 000 ₽ CARTEL POKER CLUB Волоколамское шоссе, 124",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
-      "upcoming": 2
+      "upcoming": 3
     },
     {
       "name": "Check-Check by VooDooSh",
@@ -417,7 +417,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:00 Check-Check Club FREE ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ]
@@ -485,11 +485,34 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "FREEZOUT 2 18:15 1 500 ₽ DUCKS POKER CLUB проспект Мира, 102с25",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
+          "source": "https://pokernomoney.ru"
+        },
+        {
+          "_id": "14431b37",
+          "date": "2026-11-30",
+          "time": "19:30",
+          "club": "DUCKS POKER CLUB",
+          "tournament": "MONDAY BOUNTY LITE",
+          "fee_rub": 0,
+          "type": "Баунти / Нокаут",
+          "game": null,
+          "district": null,
+          "source_url": "https://pokernomoney.ru/tournaments/39724",
+          "address": "проспект Мира, 102с25",
+          "late_reg_until": null,
+          "late_reg_minutes": null,
+          "late_reg_source": null,
+          "reentry_limit": null,
+          "reentry_cost_rub": null,
+          "addon_allowed": null,
+          "duration_minutes": null,
+          "source_card_text": "Баунти / Нокаут MONDAY BOUNTY LITE 19:30 Бесплатно DUCKS POKER CLUB проспект Мира, 102с25",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
-      "upcoming": 1
+      "upcoming": 2
     },
     {
       "name": "EMPIRE POKER CLUB",
@@ -516,7 +539,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "18:00 EMPIRE POKER CLUB FREE ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -578,7 +601,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:10 Friendly Green Edition ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -628,7 +651,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "Баунти / Нокаут Classic Knockout 14:10 500 ₽ вход до 16:10 Friendly Poker Club Русаковская набережная, д. 1А, стр. 1",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         },
         {
@@ -651,7 +674,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "Баунти / Нокаут Classic Knockout 19:10 1 000 ₽ вход до 22:10 Friendly Poker Club Русаковская набережная, д. 1А, стр. 1",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ]
@@ -697,7 +720,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:00 GARAGE Game Club ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ]
@@ -727,7 +750,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "Баунти / Нокаут FREEROLL BOUNTY TOURNAMENT 19:00 Бесплатно вход до 22:10 HEADS UP проспект Мира, 26с2",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -810,7 +833,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM Freezeout FREEZEOUT TOURNAMENT 19:00 1 500 ₽ вход до 21:30 Joker Poker Club Moscow Варшавское ш. д. 160, ТЦ Галерея Атлантис, 3 эт. Запись в 1 клик",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -818,11 +841,35 @@
     },
     {
       "name": "Kicker Club",
-      "address": "♠",
+      "address": "FREE ♠",
       "contacts": {},
-      "schedule": [],
+      "schedule": [
+        {
+          "_id": "72288e9e",
+          "date": "2026-11-30",
+          "time": "19:00",
+          "club": "Kicker Club",
+          "tournament": "Турнир клуба",
+          "fee_rub": 0,
+          "type": "",
+          "game": null,
+          "district": null,
+          "source_url": "https://pokernomoney.ru/tournaments/39601",
+          "address": "FREE ♠",
+          "late_reg_until": null,
+          "late_reg_minutes": null,
+          "late_reg_source": null,
+          "reentry_limit": null,
+          "reentry_cost_rub": null,
+          "addon_allowed": null,
+          "duration_minutes": null,
+          "source_card_text": "19:00 Kicker Club FREE ♠",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
+          "source": "https://pokernomoney.ru"
+        }
+      ],
       "coordinates": null,
-      "upcoming": 0
+      "upcoming": 1
     },
     {
       "name": "King of Table",
@@ -849,7 +896,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM Обучающий Школа покера 18:00 Бесплатно King of Table Москва, ул. Бакунинская, 23–41",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -890,8 +937,32 @@
       "reentry_cost_rub": null,
       "late_reg_minutes": null,
       "duration_minutes": null,
-      "upcoming": 0,
-      "schedule": []
+      "upcoming": 1,
+      "schedule": [
+        {
+          "_id": "3aa94742",
+          "date": "2026-11-30",
+          "time": "19:00",
+          "club": "Level",
+          "tournament": "Турнир клуба",
+          "fee_rub": 0,
+          "type": "",
+          "game": null,
+          "district": null,
+          "source_url": "https://pokernomoney.ru/tournaments/39801",
+          "address": "♠",
+          "late_reg_until": null,
+          "late_reg_minutes": null,
+          "late_reg_source": null,
+          "reentry_limit": null,
+          "reentry_cost_rub": null,
+          "addon_allowed": null,
+          "duration_minutes": null,
+          "source_card_text": "19:00 Level ♠",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
+          "source": "https://pokernomoney.ru"
+        }
+      ]
     },
     {
       "name": "Magnum Club",
@@ -918,7 +989,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:00 Magnum Club ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -965,7 +1036,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "Фрирол FREEROLL TOURNAMENT 19:00 Бесплатно вход до 60:00 MASK OFF POKER Сущевский вал, д.16с1",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ]
@@ -1020,7 +1091,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM Турбо Baby stack turbo 19:00 500 ₽ Minds Новочеремушкинская ул., д. 21а",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ]
@@ -1073,7 +1144,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:00 Nuts poker club Moscow ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ]
@@ -1110,7 +1181,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM Mystery Bounty FREEROLL MYSTERY BOUNTY | ЗАКРЫТИЕ РЕЙТИНГА 19:00 Бесплатно Ocean's Poker Club Нижняя Красносельская улица, 35 с. 59",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -1127,8 +1198,32 @@
       "name": "PLAYWAY",
       "address": "♠",
       "contacts": {},
-      "schedule": [],
-      "upcoming": 0
+      "schedule": [
+        {
+          "_id": "e8cad6c3",
+          "date": "2026-11-30",
+          "time": "19:00",
+          "club": "PLAYWAY",
+          "tournament": "Турнир клуба",
+          "fee_rub": 0,
+          "type": "",
+          "game": null,
+          "district": null,
+          "source_url": "https://pokernomoney.ru/tournaments/39882",
+          "address": "♠",
+          "late_reg_until": null,
+          "late_reg_minutes": null,
+          "late_reg_source": null,
+          "reentry_limit": null,
+          "reentry_cost_rub": null,
+          "addon_allowed": null,
+          "duration_minutes": null,
+          "source_card_text": "19:00 PLAYWAY ♠",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
+          "source": "https://pokernomoney.ru"
+        }
+      ],
+      "upcoming": 1
     },
     {
       "name": "Pocket Rockets Club",
@@ -1208,7 +1303,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:00 POKER FACE Сlub ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ]
@@ -1217,9 +1312,33 @@
       "name": "POKER HOUSE",
       "address": "FREE ♠",
       "contacts": {},
-      "schedule": [],
+      "schedule": [
+        {
+          "_id": "c372d64e",
+          "date": "2026-11-30",
+          "time": "19:00",
+          "club": "POKER HOUSE",
+          "tournament": "Турнир клуба",
+          "fee_rub": 0,
+          "type": "",
+          "game": null,
+          "district": null,
+          "source_url": "https://pokernomoney.ru/tournaments/39822",
+          "address": "FREE ♠",
+          "late_reg_until": null,
+          "late_reg_minutes": null,
+          "late_reg_source": null,
+          "reentry_limit": null,
+          "reentry_cost_rub": null,
+          "addon_allowed": null,
+          "duration_minutes": null,
+          "source_card_text": "19:00 POKER HOUSE FREE ♠",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
+          "source": "https://pokernomoney.ru"
+        }
+      ],
       "coordinates": null,
-      "upcoming": 0
+      "upcoming": 1
     },
     {
       "name": "Poker Play",
@@ -1254,7 +1373,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:00 Poker Room GTO ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -1264,9 +1383,33 @@
       "name": "Poker Room GTO Раменки",
       "address": "♠",
       "contacts": {},
-      "schedule": [],
+      "schedule": [
+        {
+          "_id": "e1425883",
+          "date": "2026-11-30",
+          "time": "20:00",
+          "club": "Poker Room GTO Раменки",
+          "tournament": "Турнир клуба",
+          "fee_rub": 0,
+          "type": "",
+          "game": null,
+          "district": null,
+          "source_url": "https://pokernomoney.ru/tournaments/39766",
+          "address": "♠",
+          "late_reg_until": null,
+          "late_reg_minutes": null,
+          "late_reg_source": null,
+          "reentry_limit": null,
+          "reentry_cost_rub": null,
+          "addon_allowed": null,
+          "duration_minutes": null,
+          "source_card_text": "20:00 Poker Room GTO Раменки ♠",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
+          "source": "https://pokernomoney.ru"
+        }
+      ],
       "coordinates": null,
-      "upcoming": 0
+      "upcoming": 1
     },
     {
       "name": "Poker Spot",
@@ -1330,7 +1473,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "Отбор · MPT December-2026 Сателлит MPT Championship отборочный турнир 19:00 Бесплатно QQ POKER CLUB Нагатинская улица, 16",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -1377,7 +1520,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM Дип-стек FREEZE OUT KNOCKOUT 19:00 2 000 ₽ Quantum Новая Басманная улица, 19 ст7",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ]
@@ -1411,7 +1554,7 @@
         {
           "_id": "146a5da1",
           "date": "2026-11-30",
-          "time": "00:02",
+          "time": "18:00",
           "club": "River Room",
           "tournament": "FREEROLL | Classic Holdem",
           "fee_rub": 0,
@@ -1427,8 +1570,8 @@
           "reentry_cost_rub": null,
           "addon_allowed": null,
           "duration_minutes": null,
-          "source_card_text": "Фрирол FREEROLL | Classic Holdem 00:02 Бесплатно River Room Сретенский бульвар, д. 6 с. 1/1",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "source_card_text": "Фрирол FREEROLL | Classic Holdem 18:00 Бесплатно River Room Сретенский бульвар, д. 6 с. 1/1",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -1467,7 +1610,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:00 Royal Raise ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -1526,15 +1669,15 @@
           "district": null,
           "source_url": "https://pokernomoney.ru/tournaments/38058",
           "address": "Новолесная улица, д. 8/12",
-          "late_reg_until": null,
-          "late_reg_minutes": null,
-          "late_reg_source": null,
+          "late_reg_until": "22:30",
+          "late_reg_minutes": 210,
+          "late_reg_source": "homepage_text",
           "reentry_limit": null,
           "reentry_cost_rub": null,
           "addon_allowed": null,
           "duration_minutes": null,
-          "source_card_text": "Фрирол SEASON OPENING FREEROLL KUNG-FU TOURNAMENT POKER 19:00 Бесплатно SRP EQUITY Новолесная улица, д. 8/12",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "source_card_text": "Фрирол SEASON OPENING FREEROLL KUNG-FU TOURNAMENT POKER 19:00 Бесплатно вход до 22:30 SRP EQUITY Новолесная улица, д. 8/12",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -1595,7 +1738,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:00 TROYA покер FREE ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -1688,7 +1831,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:00 БКМ ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -1699,8 +1842,32 @@
       "name": "БЛЕФ?",
       "address": "FREE ♠",
       "contacts": {},
-      "schedule": [],
-      "upcoming": 0
+      "schedule": [
+        {
+          "_id": "c3b4b9f2",
+          "date": "2026-11-30",
+          "time": "19:00",
+          "club": "БЛЕФ?",
+          "tournament": "Турнир клуба",
+          "fee_rub": 0,
+          "type": "",
+          "game": null,
+          "district": null,
+          "source_url": "https://pokernomoney.ru/tournaments/39816",
+          "address": "FREE ♠",
+          "late_reg_until": null,
+          "late_reg_minutes": null,
+          "late_reg_source": null,
+          "reentry_limit": null,
+          "reentry_cost_rub": null,
+          "addon_allowed": null,
+          "duration_minutes": null,
+          "source_card_text": "19:00 БЛЕФ? FREE ♠",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
+          "source": "https://pokernomoney.ru"
+        }
+      ],
+      "upcoming": 1
     },
     {
       "name": "Восьмёрка Кикер",
@@ -1818,8 +1985,32 @@
       "reentry_cost_rub": null,
       "late_reg_minutes": null,
       "duration_minutes": null,
-      "upcoming": 0,
-      "schedule": []
+      "upcoming": 1,
+      "schedule": [
+        {
+          "_id": "ce38999e",
+          "date": "2026-11-30",
+          "time": "19:00",
+          "club": "МАКСИМУМ",
+          "tournament": "Классика MAXIMUM CLASSIC TOURNAMENT",
+          "fee_rub": 0,
+          "type": "",
+          "game": null,
+          "district": null,
+          "source_url": "https://pokernomoney.ru/tournaments/39879",
+          "address": "★ 4.7 (14) Большая Никитская 43",
+          "late_reg_until": "22:10",
+          "late_reg_minutes": 190,
+          "late_reg_source": "homepage_text",
+          "reentry_limit": null,
+          "reentry_cost_rub": null,
+          "addon_allowed": null,
+          "duration_minutes": null,
+          "source_card_text": "Классика MAXIMUM CLASSIC TOURNAMENT 19:00 Бесплатно вход до 22:10 МАКСИМУМ ★ 4.7 (14) Большая Никитская 43",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
+          "source": "https://pokernomoney.ru"
+        }
+      ]
     },
     {
       "name": "Московский Покерный Зал",
@@ -1889,7 +2080,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "★ PREMIUM Царь горы «Взрывная гора» 19:00 Бесплатно Покерный клуб «Дистанция» ★ 5.0 (9) Ленинградский проспект 32/2",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -1928,7 +2119,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "Фрирол FREE ROLL x Classic hold'em tournament 19:30 Бесплатно вход до 22:00 Резиденция ПОКЕР ★ 5.0 (1) Mos Kalyan, Таганская ул., 29, стр. 1",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -1980,7 +2171,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "19:00 ХРОНИКИ FREE ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         },
         {
@@ -2003,7 +2194,7 @@
           "addon_allowed": null,
           "duration_minutes": null,
           "source_card_text": "23:00 ХРОНИКИ ♠",
-          "fetched_at": "2026-11-30T03:28:04+03:00",
+          "fetched_at": "2026-11-30T11:51:09+03:00",
           "source": "https://pokernomoney.ru"
         }
       ],
@@ -2011,29 +2202,6 @@
     }
   ],
   "events": [
-    {
-      "_id": "146a5da1",
-      "date": "2026-11-30",
-      "time": "00:02",
-      "club": "River Room",
-      "tournament": "FREEROLL | Classic Holdem",
-      "fee_rub": 0,
-      "type": "Фрирол",
-      "game": "NLH",
-      "district": null,
-      "source_url": "https://pokernomoney.ru/tournaments/39514",
-      "address": "Сретенский бульвар, д. 6 с. 1/1",
-      "late_reg_until": null,
-      "late_reg_minutes": null,
-      "late_reg_source": null,
-      "reentry_limit": null,
-      "reentry_cost_rub": null,
-      "addon_allowed": null,
-      "duration_minutes": null,
-      "source_card_text": "Фрирол FREEROLL | Classic Holdem 00:02 Бесплатно River Room Сретенский бульвар, д. 6 с. 1/1",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
-      "source": "https://pokernomoney.ru"
-    },
     {
       "_id": "38e0eb2a",
       "date": "2026-11-30",
@@ -2054,7 +2222,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "Баунти / Нокаут Classic Knockout 14:10 500 ₽ вход до 16:10 Friendly Poker Club Русаковская набережная, д. 1А, стр. 1",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2077,7 +2245,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM BASIC 16:00 Бесплатно вход до 18:25 Ace Poker Club улица Сергия Радонежского, 9с5",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2100,7 +2268,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "Классика CHAMPION HUNT 18:00 1 000 ₽ Aria Royale ул. Братиславская, д. 28 (2 этаж)",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2123,7 +2291,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "18:00 EMPIRE POKER CLUB FREE ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2146,7 +2314,30 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM Обучающий Школа покера 18:00 Бесплатно King of Table Москва, ул. Бакунинская, 23–41",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
+      "source": "https://pokernomoney.ru"
+    },
+    {
+      "_id": "146a5da1",
+      "date": "2026-11-30",
+      "time": "18:00",
+      "club": "River Room",
+      "tournament": "FREEROLL | Classic Holdem",
+      "fee_rub": 0,
+      "type": "Фрирол",
+      "game": "NLH",
+      "district": null,
+      "source_url": "https://pokernomoney.ru/tournaments/39514",
+      "address": "Сретенский бульвар, д. 6 с. 1/1",
+      "late_reg_until": null,
+      "late_reg_minutes": null,
+      "late_reg_source": null,
+      "reentry_limit": null,
+      "reentry_cost_rub": null,
+      "addon_allowed": null,
+      "duration_minutes": null,
+      "source_card_text": "Фрирол FREEROLL | Classic Holdem 18:00 Бесплатно River Room Сретенский бульвар, д. 6 с. 1/1",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2169,7 +2360,30 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "FREEZOUT 2 18:15 1 500 ₽ DUCKS POKER CLUB проспект Мира, 102с25",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
+      "source": "https://pokernomoney.ru"
+    },
+    {
+      "_id": "51fc33de",
+      "date": "2026-11-30",
+      "time": "18:30",
+      "club": "CARTEL POKER CLUB",
+      "tournament": "Обучение",
+      "fee_rub": 0,
+      "type": "Обучающий",
+      "game": null,
+      "district": null,
+      "source_url": "https://pokernomoney.ru/tournaments/39900",
+      "address": "Волоколамское шоссе, 124",
+      "late_reg_until": "22:30",
+      "late_reg_minutes": 240,
+      "late_reg_source": "homepage_text",
+      "reentry_limit": null,
+      "reentry_cost_rub": null,
+      "addon_allowed": null,
+      "duration_minutes": null,
+      "source_card_text": "Обучающий Обучение 18:30 Бесплатно вход до 22:30 CARTEL POKER CLUB Волоколамское шоссе, 124",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2192,7 +2406,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM PKO PROGRESSIVE BOUNTY TOURNAMENT 19:00 Бесплатно AA poker club ул. Генерала Белова, 8",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2215,7 +2429,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM Фрирол FREEROLL 19:00 Бесплатно вход до 22:00 Ace Poker Club улица Сергия Радонежского, 9с5",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2238,30 +2452,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM Классика Вечерняя классика 19:00 Бесплатно вход до 22:30 BetPoker ★ 5.0 (13) ул. Арбат, 25/36",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
-      "source": "https://pokernomoney.ru"
-    },
-    {
-      "_id": "526bbf49",
-      "date": "2026-11-30",
-      "time": "19:00",
-      "club": "BULLET CLUB",
-      "tournament": "Hunter on the board",
-      "fee_rub": 1000,
-      "type": "",
-      "game": null,
-      "district": null,
-      "source_url": "https://pokernomoney.ru/tournaments/31025",
-      "address": "Бережковская наб., 20 стр. 9",
-      "late_reg_until": null,
-      "late_reg_minutes": null,
-      "late_reg_source": null,
-      "reentry_limit": null,
-      "reentry_cost_rub": null,
-      "addon_allowed": null,
-      "duration_minutes": null,
-      "source_card_text": "★ PREMIUM Hunter on the board 19:00 1 000 ₽ BULLET CLUB Бережковская наб., 20 стр. 9",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2284,7 +2475,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM Бережковский Win Rate 19:00 1 500 ₽ BULLET CLUB Бережковская наб., 20 стр. 9",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2299,15 +2490,15 @@
       "district": null,
       "source_url": "https://pokernomoney.ru/tournaments/37946",
       "address": "Волоколамское шоссе, 124",
-      "late_reg_until": null,
-      "late_reg_minutes": null,
-      "late_reg_source": null,
+      "late_reg_until": "22:30",
+      "late_reg_minutes": 210,
+      "late_reg_source": "homepage_text",
       "reentry_limit": null,
       "reentry_cost_rub": null,
       "addon_allowed": null,
       "duration_minutes": null,
-      "source_card_text": "Феникс PHOENIX TOURNAMENT 19:00 1 500 ₽ CARTEL POKER CLUB Волоколамское шоссе, 124",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "source_card_text": "Феникс PHOENIX TOURNAMENT 19:00 1 500 ₽ вход до 22:30 CARTEL POKER CLUB Волоколамское шоссе, 124",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2330,7 +2521,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:00 Check-Check Club FREE ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2353,7 +2544,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:00 GARAGE Game Club ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2376,7 +2567,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "Баунти / Нокаут FREEROLL BOUNTY TOURNAMENT 19:00 Бесплатно вход до 22:10 HEADS UP проспект Мира, 26с2",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2399,7 +2590,53 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM Freezeout FREEZEOUT TOURNAMENT 19:00 1 500 ₽ вход до 21:30 Joker Poker Club Moscow Варшавское ш. д. 160, ТЦ Галерея Атлантис, 3 эт. Запись в 1 клик",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
+      "source": "https://pokernomoney.ru"
+    },
+    {
+      "_id": "72288e9e",
+      "date": "2026-11-30",
+      "time": "19:00",
+      "club": "Kicker Club",
+      "tournament": "Турнир клуба",
+      "fee_rub": 0,
+      "type": "",
+      "game": null,
+      "district": null,
+      "source_url": "https://pokernomoney.ru/tournaments/39601",
+      "address": "FREE ♠",
+      "late_reg_until": null,
+      "late_reg_minutes": null,
+      "late_reg_source": null,
+      "reentry_limit": null,
+      "reentry_cost_rub": null,
+      "addon_allowed": null,
+      "duration_minutes": null,
+      "source_card_text": "19:00 Kicker Club FREE ♠",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
+      "source": "https://pokernomoney.ru"
+    },
+    {
+      "_id": "3aa94742",
+      "date": "2026-11-30",
+      "time": "19:00",
+      "club": "Level",
+      "tournament": "Турнир клуба",
+      "fee_rub": 0,
+      "type": "",
+      "game": null,
+      "district": null,
+      "source_url": "https://pokernomoney.ru/tournaments/39801",
+      "address": "♠",
+      "late_reg_until": null,
+      "late_reg_minutes": null,
+      "late_reg_source": null,
+      "reentry_limit": null,
+      "reentry_cost_rub": null,
+      "addon_allowed": null,
+      "duration_minutes": null,
+      "source_card_text": "19:00 Level ♠",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2422,7 +2659,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:00 Magnum Club ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2445,7 +2682,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "Фрирол FREEROLL TOURNAMENT 19:00 Бесплатно вход до 60:00 MASK OFF POKER Сущевский вал, д.16с1",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2468,7 +2705,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM Турбо Baby stack turbo 19:00 500 ₽ Minds Новочеремушкинская ул., д. 21а",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2491,7 +2728,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:00 Nuts poker club Moscow ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2514,7 +2751,30 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM Mystery Bounty FREEROLL MYSTERY BOUNTY | ЗАКРЫТИЕ РЕЙТИНГА 19:00 Бесплатно Ocean's Poker Club Нижняя Красносельская улица, 35 с. 59",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
+      "source": "https://pokernomoney.ru"
+    },
+    {
+      "_id": "e8cad6c3",
+      "date": "2026-11-30",
+      "time": "19:00",
+      "club": "PLAYWAY",
+      "tournament": "Турнир клуба",
+      "fee_rub": 0,
+      "type": "",
+      "game": null,
+      "district": null,
+      "source_url": "https://pokernomoney.ru/tournaments/39882",
+      "address": "♠",
+      "late_reg_until": null,
+      "late_reg_minutes": null,
+      "late_reg_source": null,
+      "reentry_limit": null,
+      "reentry_cost_rub": null,
+      "addon_allowed": null,
+      "duration_minutes": null,
+      "source_card_text": "19:00 PLAYWAY ♠",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2537,7 +2797,30 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:00 POKER FACE Сlub ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
+      "source": "https://pokernomoney.ru"
+    },
+    {
+      "_id": "c372d64e",
+      "date": "2026-11-30",
+      "time": "19:00",
+      "club": "POKER HOUSE",
+      "tournament": "Турнир клуба",
+      "fee_rub": 0,
+      "type": "",
+      "game": null,
+      "district": null,
+      "source_url": "https://pokernomoney.ru/tournaments/39822",
+      "address": "FREE ♠",
+      "late_reg_until": null,
+      "late_reg_minutes": null,
+      "late_reg_source": null,
+      "reentry_limit": null,
+      "reentry_cost_rub": null,
+      "addon_allowed": null,
+      "duration_minutes": null,
+      "source_card_text": "19:00 POKER HOUSE FREE ♠",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2560,7 +2843,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:00 Poker Room GTO ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2583,7 +2866,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "Отбор · MPT December-2026 Сателлит MPT Championship отборочный турнир 19:00 Бесплатно QQ POKER CLUB Нагатинская улица, 16",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2606,7 +2889,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM Дип-стек FREEZE OUT KNOCKOUT 19:00 2 000 ₽ Quantum Новая Басманная улица, 19 ст7",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2629,7 +2912,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:00 Royal Raise ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2644,15 +2927,15 @@
       "district": null,
       "source_url": "https://pokernomoney.ru/tournaments/38058",
       "address": "Новолесная улица, д. 8/12",
-      "late_reg_until": null,
-      "late_reg_minutes": null,
-      "late_reg_source": null,
+      "late_reg_until": "22:30",
+      "late_reg_minutes": 210,
+      "late_reg_source": "homepage_text",
       "reentry_limit": null,
       "reentry_cost_rub": null,
       "addon_allowed": null,
       "duration_minutes": null,
-      "source_card_text": "Фрирол SEASON OPENING FREEROLL KUNG-FU TOURNAMENT POKER 19:00 Бесплатно SRP EQUITY Новолесная улица, д. 8/12",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "source_card_text": "Фрирол SEASON OPENING FREEROLL KUNG-FU TOURNAMENT POKER 19:00 Бесплатно вход до 22:30 SRP EQUITY Новолесная улица, д. 8/12",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2675,7 +2958,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:00 TROYA покер FREE ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2698,7 +2981,53 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:00 БКМ ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
+      "source": "https://pokernomoney.ru"
+    },
+    {
+      "_id": "c3b4b9f2",
+      "date": "2026-11-30",
+      "time": "19:00",
+      "club": "БЛЕФ?",
+      "tournament": "Турнир клуба",
+      "fee_rub": 0,
+      "type": "",
+      "game": null,
+      "district": null,
+      "source_url": "https://pokernomoney.ru/tournaments/39816",
+      "address": "FREE ♠",
+      "late_reg_until": null,
+      "late_reg_minutes": null,
+      "late_reg_source": null,
+      "reentry_limit": null,
+      "reentry_cost_rub": null,
+      "addon_allowed": null,
+      "duration_minutes": null,
+      "source_card_text": "19:00 БЛЕФ? FREE ♠",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
+      "source": "https://pokernomoney.ru"
+    },
+    {
+      "_id": "ce38999e",
+      "date": "2026-11-30",
+      "time": "19:00",
+      "club": "МАКСИМУМ",
+      "tournament": "Классика MAXIMUM CLASSIC TOURNAMENT",
+      "fee_rub": 0,
+      "type": "",
+      "game": null,
+      "district": null,
+      "source_url": "https://pokernomoney.ru/tournaments/39879",
+      "address": "★ 4.7 (14) Большая Никитская 43",
+      "late_reg_until": "22:10",
+      "late_reg_minutes": 190,
+      "late_reg_source": "homepage_text",
+      "reentry_limit": null,
+      "reentry_cost_rub": null,
+      "addon_allowed": null,
+      "duration_minutes": null,
+      "source_card_text": "Классика MAXIMUM CLASSIC TOURNAMENT 19:00 Бесплатно вход до 22:10 МАКСИМУМ ★ 4.7 (14) Большая Никитская 43",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2721,7 +3050,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "★ PREMIUM Царь горы «Взрывная гора» 19:00 Бесплатно Покерный клуб «Дистанция» ★ 5.0 (9) Ленинградский проспект 32/2",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2744,7 +3073,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:00 ХРОНИКИ FREE ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2767,7 +3096,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "19:10 Friendly Green Edition ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2790,7 +3119,30 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "Баунти / Нокаут Classic Knockout 19:10 1 000 ₽ вход до 22:10 Friendly Poker Club Русаковская набережная, д. 1А, стр. 1",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
+      "source": "https://pokernomoney.ru"
+    },
+    {
+      "_id": "14431b37",
+      "date": "2026-11-30",
+      "time": "19:30",
+      "club": "DUCKS POKER CLUB",
+      "tournament": "MONDAY BOUNTY LITE",
+      "fee_rub": 0,
+      "type": "Баунти / Нокаут",
+      "game": null,
+      "district": null,
+      "source_url": "https://pokernomoney.ru/tournaments/39724",
+      "address": "проспект Мира, 102с25",
+      "late_reg_until": null,
+      "late_reg_minutes": null,
+      "late_reg_source": null,
+      "reentry_limit": null,
+      "reentry_cost_rub": null,
+      "addon_allowed": null,
+      "duration_minutes": null,
+      "source_card_text": "Баунти / Нокаут MONDAY BOUNTY LITE 19:30 Бесплатно DUCKS POKER CLUB проспект Мира, 102с25",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2813,7 +3165,30 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "Фрирол FREE ROLL x Classic hold'em tournament 19:30 Бесплатно вход до 22:00 Резиденция ПОКЕР ★ 5.0 (1) Mos Kalyan, Таганская ул., 29, стр. 1",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
+      "source": "https://pokernomoney.ru"
+    },
+    {
+      "_id": "e1425883",
+      "date": "2026-11-30",
+      "time": "20:00",
+      "club": "Poker Room GTO Раменки",
+      "tournament": "Турнир клуба",
+      "fee_rub": 0,
+      "type": "",
+      "game": null,
+      "district": null,
+      "source_url": "https://pokernomoney.ru/tournaments/39766",
+      "address": "♠",
+      "late_reg_until": null,
+      "late_reg_minutes": null,
+      "late_reg_source": null,
+      "reentry_limit": null,
+      "reentry_cost_rub": null,
+      "addon_allowed": null,
+      "duration_minutes": null,
+      "source_card_text": "20:00 Poker Room GTO Раменки ♠",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2836,7 +3211,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "23:00 ХРОНИКИ ♠",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     },
     {
@@ -2859,7 +3234,7 @@
       "addon_allowed": null,
       "duration_minutes": null,
       "source_card_text": "Freezeout FREEZEOUT 23:30 23:30 1 000 ₽ CARTEL POKER CLUB Волоколамское шоссе, 124",
-      "fetched_at": "2026-11-30T03:28:04+03:00",
+      "fetched_at": "2026-11-30T11:51:09+03:00",
       "source": "https://pokernomoney.ru"
     }
   ]
